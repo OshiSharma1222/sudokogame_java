@@ -2,6 +2,10 @@
 
 A desktop Sudoku game built with Java Swing.
 
+> **Mobile version:** an Android and iOS port built with Expo and React Native lives in
+> [`mobile/`](mobile/). It reuses the same generator and solver, and adds notes, undo,
+> hints, a timer and autosave. See [mobile/README.md](mobile/README.md) to run it.
+
 ## Overview
 
 This project provides a complete playable Sudoku experience in a single Java source file:
